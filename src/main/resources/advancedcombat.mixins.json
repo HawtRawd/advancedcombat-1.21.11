@@ -1,0 +1,19 @@
+{
+	"required": true,
+	"package": "net.hawtrawd.mixin",
+	"compatibilityLevel": "JAVA_21",
+	"mixins": [
+		"PlayerAttackMixin",
+		"LivingEntityDamageMixin",
+		"LivingEntityKnockbackMixin",
+		"LivingEntityUseItemMixin",
+		"AllRounderParryMixin",
+		"PlayerAttackSpeedMixin"
+	],
+	"injectors": {
+		"defaultRequire": 1
+	},
+	"overwrites": {
+		"requireAnnotations": true
+	}
+}
